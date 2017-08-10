@@ -8,4 +8,4 @@
 # kanban (https://trello.com/b/tiK06e1n/projeto-e-desenvolvimento-de-sistemas)
 # software
 
-<link href="style.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet" title="AQUI">
