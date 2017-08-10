@@ -1,14 +1,14 @@
 
-casos de uso
+Casos de Uso
 
-gerenciamento de tarefas
+Gerenciamento de Tarefas
 
-arquitetura de software
+Arquitetura de Software
 
-[[especificações de interface |https://docs.google.com/document/d/1dhzYRhmskSBepUoFy26-LfwpMT7Zn-EbRm_5bJ4kV8c/edit?usp=sharing]]
+[[Especificações de Interface |https://docs.google.com/document/d/1dhzYRhmskSBepUoFy26-LfwpMT7Zn-EbRm_5bJ4kV8c/edit?usp=sharing]]
 
-[[regras de negócio | https://drive.google.com/open?id=1Wo10M556VKmoQ23FBl3bUlES4jVcXpcarsn-a01b3lA ]]
+[[Regras de Negócio | https://drive.google.com/open?id=1Wo10M556VKmoQ23FBl3bUlES4jVcXpcarsn-a01b3lA ]]
 
-[[kanban | https://trello.com/b/tiK06e1n/projeto-e-desenvolvimento-de-sistemas ]]
+[[Kanban | https://trello.com/b/tiK06e1n/projeto-e-desenvolvimento-de-sistemas ]]
 
-software
+Software
