@@ -3,7 +3,7 @@ Casos de Uso
 
 Gerenciamento de Tarefas
 
-Arquitetura de Software
+[Arquitetura de Software](https://docs.google.com/document/d/1a-6dIgby-b2WR29lkIXh_Zf4GfhiUc-rQipEK9wlRqc)
 
 [[Especificações de Interface |https://docs.google.com/document/d/1dhzYRhmskSBepUoFy26-LfwpMT7Zn-EbRm_5bJ4kV8c/edit?usp=sharing]]
 
