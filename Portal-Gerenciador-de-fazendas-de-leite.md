@@ -1,7 +1,7 @@
 
 [Casos de Uso](https://docs.google.com/document/d/1Hz0hirKKutlHvUPmoKhzPiV_pDSLUNN5gxtihaB8P38)
 
-Gerenciamento de Tarefas
+[Gerenciamento de Tarefas](https://trello.com/b/tiK06e1n/projeto-e-desenvolvimento-de-sistemas)
 
 [Arquitetura de Software](https://docs.google.com/document/d/1a-6dIgby-b2WR29lkIXh_Zf4GfhiUc-rQipEK9wlRqc)
 
