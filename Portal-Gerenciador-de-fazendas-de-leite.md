@@ -6,7 +6,7 @@ Gerenciamento de Tarefas
 
 [[Arquitetura de Software | https://drive.google.com/open?id=1a-6dIgby-b2WR29lkIXh_Zf4GfhiUc-rQipEK9wlRqc ]]
 
-[[Especificações de Interface | https://drive.google.com/open?id=1dhzYRhmskSBepUoFy26-LfwpMT7Zn-EbRm_5bJ4kV8c ]]
+[[Especificações de Interface | https://docs.google.com/document/d/1wlC58CrUrRtTOgRpYcS8vvJ9TDtoswNEw83Fjqjci4g/edit?usp=sharing ]]
 
 [[Regras de Negócio | https://drive.google.com/open?id=1Wo10M556VKmoQ23FBl3bUlES4jVcXpcarsn-a01b3lA ]]
 
