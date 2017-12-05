@@ -1,6 +1,6 @@
 ## Links:
 
-[[Casos de Uso | https://drive.google.com/open?id=1Hz0hirKKutlHvUPmoKhzPiV_pDSLUNN5gxtihaB8P38]]
+[[Casos de Uso | https://docs.google.com/document/d/1ivoQHLd4kDceNyuxEWpnSFJjQqc7RzpeFWwCb8AF_ps/edit?usp=sharing]]
 
 Gerenciamento de Tarefas
 
